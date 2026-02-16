@@ -1,4 +1,4 @@
-const whatsappNumber = "YOUR_WHATSAPP_NUMBER";
+const whatsappNumber = "0123456789";
 
 const trending = [
   "Best laptop under ₹50k",
